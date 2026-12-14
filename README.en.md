@@ -1,11 +1,11 @@
-[![Movk MapLibre](https://maplibre.mhaibaraai.cn/og-image.png)](https://maplibre.mhaibaraai.cn/)
+[![Movk MapLibre](https://maplibre.mhaibaraai.me/og-image.png)](https://maplibre.mhaibaraai.me/)
 
 English | [简体中文](./README.md)
 
 > A declarative MapLibre GL wrapper — compose maps with `MaplibreMap` / `MaplibreSource` / `MaplibreLayer` components and composables. The same `src/runtime` ships as a Nuxt 4 module and works in plain Vue + Vite projects via a Vite plugin. Built-in 3D buildings, dynamic effects (radar / diffusion / glow), sky / terrain environments, drawing (terra-draw), Tianditu tiles, WMS / WMTS, and multi-CRS localization support.
 
-[![Install MCP in Cursor](https://maplibre.mhaibaraai.cn/mcp/badge.svg)](https://maplibre.mhaibaraai.cn/mcp/deeplink)
-[![Install MCP in VS Code](https://maplibre.mhaibaraai.cn/mcp/badge.svg?ide=vscode)](https://maplibre.mhaibaraai.cn/mcp/deeplink?ide=vscode)
+[![Install MCP in Cursor](https://maplibre.mhaibaraai.me/mcp/badge.svg)](https://maplibre.mhaibaraai.me/mcp/deeplink)
+[![Install MCP in VS Code](https://maplibre.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://maplibre.mhaibaraai.me/mcp/deeplink?ide=vscode)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
 [![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82.svg)](https://nuxt.com/)
@@ -14,7 +14,7 @@ English | [简体中文](./README.md)
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![License][license-src]][license-href]
 
-- 📖 [Documentation](https://maplibre.mhaibaraai.cn)
+- 📖 [Documentation](https://maplibre.mhaibaraai.me)
 - 🇨🇳 [中文 README](./README.md)
 
 ## ✨ Features

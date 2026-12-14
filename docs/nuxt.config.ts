@@ -20,7 +20,7 @@ export default defineNuxtConfig({
 
   $production: {
     site: {
-      url: 'https://maplibre.mhaibaraai.cn'
+      url: 'https://maplibre.mhaibaraai.me'
     },
     content: {
       database: { type: 'd1', bindingName: 'DB' }
@@ -149,7 +149,7 @@ export default defineNuxtConfig({
   },
 
   llms: {
-    domain: 'https://maplibre.mhaibaraai.cn',
+    domain: 'https://maplibre.mhaibaraai.me',
     title: 'Movk MapLibre',
     description: '声明式 MapLibre GL 封装库：提供 MaplibreMap / MaplibreSource / MaplibreLayer 等组件与 composables，原生支持 Nuxt 4 模块，并经 Vite 插件在纯 Vue + Vite 项目中通用；内置 3D 建筑、雷达 / 扩散 / 辉光等动态效果，sky / terrain 环境，terra-draw 绘制、天地图、WMS / WMTS 与多坐标系本土化。',
     full: {

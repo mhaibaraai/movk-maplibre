@@ -1,6 +1,6 @@
 # Component catalog
 
-Components are auto-imported with the `Maplibre` prefix. For full props use the MCP tool `get-component` / `get-component-metadata` or the docs at `https://maplibre.mhaibaraai.cn`. Below are the most common ones with minimal usage.
+Components are auto-imported with the `Maplibre` prefix. For full props use the MCP tool `get-component` / `get-component-metadata` or the docs at `https://maplibre.mhaibaraai.me`. Below are the most common ones with minimal usage.
 
 ## MaplibreMap
 

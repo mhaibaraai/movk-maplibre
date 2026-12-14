@@ -1,11 +1,11 @@
-[![Movk MapLibre](https://maplibre.mhaibaraai.cn/og-image.png)](https://maplibre.mhaibaraai.cn/)
+[![Movk MapLibre](https://maplibre.mhaibaraai.me/og-image.png)](https://maplibre.mhaibaraai.me/)
 
 简体中文 | [English](./README.en.md)
 
 > 声明式 MapLibre GL 封装库 —— 用 `MaplibreMap` / `MaplibreSource` / `MaplibreLayer` 等组件与 composables 组合地图。同一套 `src/runtime` 既作为 Nuxt 4 模块发布，也经 Vite 插件在纯 Vue + Vite 项目中使用。无需 access token，内置 3D 建筑、雷达 / 扩散 / 辉光等动态效果，sky / terrain 环境，绘制（terra-draw）、天地图、WMS / WMTS 与多坐标系本土化支持。
 
-[![Install MCP in Cursor](https://maplibre.mhaibaraai.cn/mcp/badge.svg)](https://maplibre.mhaibaraai.cn/mcp/deeplink)
-[![Install MCP in VS Code](https://maplibre.mhaibaraai.cn/mcp/badge.svg?ide=vscode)](https://maplibre.mhaibaraai.cn/mcp/deeplink?ide=vscode)
+[![Install MCP in Cursor](https://maplibre.mhaibaraai.me/mcp/badge.svg)](https://maplibre.mhaibaraai.me/mcp/deeplink)
+[![Install MCP in VS Code](https://maplibre.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://maplibre.mhaibaraai.me/mcp/deeplink?ide=vscode)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
 [![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82.svg)](https://nuxt.com/)
@@ -14,7 +14,7 @@
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![License][license-src]][license-href]
 
-- 📖 [在线文档](https://maplibre.mhaibaraai.cn)
+- 📖 [在线文档](https://maplibre.mhaibaraai.me)
 
 ## ✨ 特性
 
