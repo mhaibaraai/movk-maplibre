@@ -12,7 +12,7 @@ description: |
 
 `@movk/maplibre` is a declarative MapLibre GL JS v6 wrapper; MapLibre needs no access token. The same runtime ships two ways: as a **Nuxt 4 module** (components and composables auto-imported) and as a **Vue + Vite plugin** (unplugin). You compose a map from components instead of writing imperative `map.addSource` / `map.addLayer` calls.
 
-When you need exact, current props or APIs, query the docs MCP at `https://maplibre.mhaibaraai.cn/mcp` (tools `list-maplibre-components`, `get-component`, `get-layer-paint-schema`) or read `https://maplibre.mhaibaraai.cn/llms.txt`. Do not invent prop names.
+When you need exact, current props or APIs, query the docs MCP at `https://maplibre.mhaibaraai.me/mcp` (tools `list-maplibre-components`, `get-component`, `get-layer-paint-schema`) or read `https://maplibre.mhaibaraai.me/llms.txt`. Do not invent prop names.
 
 ## Install and configure
 

@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/mhaibaraai/movk-maplibre.git"
   },
-  "homepage": "https://maplibre.mhaibaraai.cn",
+  "homepage": "https://maplibre.mhaibaraai.me",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
   },

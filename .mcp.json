@@ -2,7 +2,7 @@
   "mcpServers": {
     "movk-maplibre": {
       "type": "http",
-      "url": "https://maplibre.mhaibaraai.cn/mcp"
+      "url": "https://maplibre.mhaibaraai.me/mcp"
     }
   }
 }
