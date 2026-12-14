@@ -1,5 +1,24 @@
 # 📋 Changelog
 
+## [1.3.3](https://github.com/mhaibaraai/movk-maplibre/compare/v1.3.2...v1.3.3) (2026-12-14)
+
+### 🔧 Chores
+
+* **deps:** lock file maintenance ([7c73efe](https://github.com/mhaibaraai/movk-maplibre/commit/7c73efe7d4862da276f368d25bdad3f950aa7e91))
+* **deps:** lock file maintenance ([7a9764b](https://github.com/mhaibaraai/movk-maplibre/commit/7a9764b358ed13596efabb01f125f29167d1039e))
+* **deps:** update all non-major dependencies ([df86e33](https://github.com/mhaibaraai/movk-maplibre/commit/df86e338675f091551c7f7fb2eb30b5dfd9996fc))
+* **deps:** update all non-major dependencies ([1cab8e7](https://github.com/mhaibaraai/movk-maplibre/commit/1cab8e73b844cf2947bc421f0f5579f4f6c3a2a1))
+* **deps:** update devdependency eslint to ^10.15.0 ([8f8304d](https://github.com/mhaibaraai/movk-maplibre/commit/8f8304def2b8e21381edd43761549d77d91328b8))
+* **deps:** update devdependency release-it to ^21.1.3 ([e4f1e1b](https://github.com/mhaibaraai/movk-maplibre/commit/e4f1e1bcc75969924d8675328687a9f547484d22))
+* **deps:** update devdependency vitest to ^5.1.2 ([ab669e9](https://github.com/mhaibaraai/movk-maplibre/commit/ab669e9a6be44c7d925518ccd49ebac9a8ebf599))
+* **deps:** update nuxt ([9145ab8](https://github.com/mhaibaraai/movk-maplibre/commit/9145ab8fa9bbcb44cc7a4681658e58da10b9957f))
+* **deps:** update nuxt ([b5d4766](https://github.com/mhaibaraai/movk-maplibre/commit/b5d47661f16283ceed4567eda0aa94f7734d3894))
+* **deps:** update test ([13fc931](https://github.com/mhaibaraai/movk-maplibre/commit/13fc93137f3aa231746d62b6a98e2a9332ebd399))
+* **docs:** 升级文档层并迁移至 Cloudflare Workers ([20de6fd](https://github.com/mhaibaraai/movk-maplibre/commit/20de6fdf19f623013f683780e99d36f472d03006))
+* **docs:** 更新页脚联系邮箱为域名邮箱 ([0913178](https://github.com/mhaibaraai/movk-maplibre/commit/0913178a27ad8864f1e696ae6c0deb7395baf04c))
+* **docs:** 补充 @comark/plugin-shiki 并对齐 style-spec 版本 ([eaa532c](https://github.com/mhaibaraai/movk-maplibre/commit/eaa532c454b79a6d577301cfaa20f5edf6006bea))
+* 更新项目与文档域名至 mhaibaraai.me ([b5c8ab0](https://github.com/mhaibaraai/movk-maplibre/commit/b5c8ab0f1bad417a7bafd284f47cb0dfb954c4e5))
+
 ## [1.3.2](https://github.com/mhaibaraai/movk-maplibre/compare/v1.3.1...v1.3.2) (2026-10-29)
 
 ### 🐛 Bug Fixes
