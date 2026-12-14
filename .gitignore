@@ -68,3 +68,5 @@ components.d.ts
 
 # VSC
 .history
+
+/docs/.agent-skills/
