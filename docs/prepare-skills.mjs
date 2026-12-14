@@ -11,15 +11,26 @@ export function blobId(bytes) {
   return createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex')
 }
 
-/** @param {URL} local @param {string} id @param {typeof fetch} request */
-export async function loadPage(local, id, request) {
+/** @param {URL} local @param {string} id @param {typeof fetch} request @param {string} [path] @param {string} [token] */
+export async function loadPage(local, id, request, path, token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN) {
   if (existsSync(local)) {
     const bytes = await readFile(local)
     if (blobId(bytes) === id) return bytes
   }
+  if (path) {
+    const raw = `https://raw.githubusercontent.com/mhaibaraai/skills/main/skills/${path}`
+    const page = await request(raw, { signal: AbortSignal.timeout(15000) })
+    if (page.ok) {
+      const bytes = Buffer.from(await page.arrayBuffer())
+      if (blobId(bytes) === id) return bytes
+    }
+  }
   const url = `https://api.github.com/repos/mhaibaraai/skills/git/blobs/${id}`
+  /** @type {Record<string, string>} */
+  const headers = { Accept: 'application/vnd.github.raw+json' }
+  if (token) headers.Authorization = `Bearer ${token}`
   const response = await request(url, {
-    headers: { Accept: 'application/vnd.github.raw+json' },
+    headers,
     signal: AbortSignal.timeout(15000)
   })
   if (!response.ok) throw new Error(`${url}: HTTP ${response.status}. Check that the skills commit is published.`)
@@ -35,17 +46,17 @@ export async function prepare(files, dir) {
     const output = join(root, path)
     if (existsSync(output) && blobId(await readFile(output)) === id) continue
     const local = new URL(`../../skills/skills/${path}`, import.meta.url)
-    const bytes = await loadPage(local, id, fetch)
+    const bytes = await loadPage(local, id, fetch, path)
     await mkdir(dirname(output), { recursive: true })
     await writeFile(output, bytes)
   }
 }
 
-export const skillsDir = '.agent-skills/9bbe674363049460015787cc35966105e05aa30a'
+export const skillsDir = '.agent-skills/f3ec6bb75f0d52244149ee4b02fec6cc85bfebfe'
 
 export default async function prepareSkills() {
   await prepare({
-    'movk-maplibre/SKILL.md': '10a5105f9295f56612030c6d59eb69e2a9bd431e',
+    'movk-maplibre/SKILL.md': 'd35a8b898530ac82969a0a6b227d7dd3e561e11a',
     'movk-maplibre/references/components.md': 'c9be832725e6135b28fb03ea9b6d9e856b4bcc8b',
     'movk-maplibre/references/composables.md': '12472b8a7f1dd2b434430714042c0f8606c72a07',
     'movk-maplibre/references/conventions.md': 'f94adde391838424cf90c37503a764d7283a36b7',
