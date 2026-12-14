@@ -135,7 +135,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@maplibre/maplibre-gl-style-spec": "^26.11.0",
+    "@maplibre/maplibre-gl-style-spec": "^27.4.0",
     "@movk/core": "^1.5.0",
     "@turf/area": "^7.5.1",
     "@turf/bearing": "^7.5.1",

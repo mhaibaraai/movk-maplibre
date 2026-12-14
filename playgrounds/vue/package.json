@@ -8,7 +8,7 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@maplibre/maplibre-gl-style-spec": "^26.11.0",
+    "@maplibre/maplibre-gl-style-spec": "^27.4.0",
     "@movk/maplibre": "workspace:*",
     "@nuxt/ui": "^4.13.0",
     "maplibre-gl": "^6.22.0",

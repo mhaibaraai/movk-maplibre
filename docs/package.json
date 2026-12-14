@@ -11,11 +11,12 @@
   "dependencies": {
     "@ai-sdk/openai": "^4.0.134",
     "@ai-sdk/vue": "^4.0.195",
+    "@comark/plugin-shiki": "^0.10.1",
     "@comark/vue": "^0.10.1",
     "@iconify-json/lucide": "^1.2.165",
     "@iconify-json/simple-icons": "^1.2.106",
     "@iconify-json/vscode-icons": "^1.2.105",
-    "@maplibre/maplibre-gl-style-spec": "^26.11.0",
+    "@maplibre/maplibre-gl-style-spec": "^27.4.0",
     "@modelcontextprotocol/server": "2.5.0",
     "@movk/maplibre": "workspace:*",
     "@movk/nuxt-docs": "^3.0.9",
