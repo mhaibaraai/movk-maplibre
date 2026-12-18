@@ -49,7 +49,8 @@ const module: NuxtModule<ModuleOptions, ModuleOptions, false> = defineNuxtModule
 
     const publicConfig = nuxt.options.runtimeConfig.public as Record<string, unknown>
     publicConfig.maplibre = defu(publicConfig.maplibre as Record<string, unknown> | undefined, {
-      tk: options.tk || process.env.NUXT_PUBLIC_MAPLIBRE_TK,
+      // 默认置空串而非 undefined，避免 Nitro 序列化时丢弃该键而无法被运行时 NUXT_PUBLIC_MAPLIBRE_TK 覆盖
+      tk: options.tk || process.env.NUXT_PUBLIC_MAPLIBRE_TK || '',
       glyphs: options.glyphs,
       textFont: options.textFont
     })
