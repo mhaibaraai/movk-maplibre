@@ -10,7 +10,7 @@
   "dependencies": {
     "@maplibre/maplibre-gl-style-spec": "^27.6.0",
     "@movk/maplibre": "workspace:*",
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "maplibre-gl": "^6.23.0",
     "ofetch": "^1.5.1",
     "terra-draw": "^1.41.0",
