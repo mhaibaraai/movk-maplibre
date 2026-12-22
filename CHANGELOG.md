@@ -1,5 +1,27 @@
 # 📋 Changelog
 
+## [1.3.4](https://github.com/mhaibaraai/movk-maplibre/compare/v1.3.3...v1.3.4) (2026-12-22)
+
+### 🐛 Bug Fixes
+
+* **docs:** 优化构建期技能拉取逻辑避免 403 限流 ([cb8246c](https://github.com/mhaibaraai/movk-maplibre/commit/cb8246cf40a9351b9490f3769c7ce663bc06bc28))
+* **module:** 修复未配置 tk 时运行时环境变量无法覆盖的问题 ([2abebbc](https://github.com/mhaibaraai/movk-maplibre/commit/2abebbc31a02873ad567a170e93b95d265a1496c))
+* **unplugin:** 修复 Windows 路径转义与发布包自动导入异常 ([84da9d8](https://github.com/mhaibaraai/movk-maplibre/commit/84da9d8268b11d8be7ec8fed80075da4083f8449))
+
+### 📝 Documentation
+
+* **maplibre:** 统一技能来源并修正文档 ([513cb8b](https://github.com/mhaibaraai/movk-maplibre/commit/513cb8bc73f935e5c6f310deb8f7460cbf5d1ff7))
+
+### 💄 Styles
+
+* **docs:** 同步技能拉取脚本换行格式 ([08ae702](https://github.com/mhaibaraai/movk-maplibre/commit/08ae7028acd3ad4e9f5ef2da2141f08b9d396f3f))
+* **docs:** 统一 HeaderLogo 样式并更新站点图标 ([e1cc80d](https://github.com/mhaibaraai/movk-maplibre/commit/e1cc80d0f60d6b4b98e6054d262247625ce8dab1))
+
+### 🔧 Chores
+
+* **deps:** update all non-major dependencies ([2ea0e95](https://github.com/mhaibaraai/movk-maplibre/commit/2ea0e95cc457ea1575b372edd557b2ad82ed7186))
+* **deps:** update dependency @nuxt/ui to ^4.13.3 ([f19dc69](https://github.com/mhaibaraai/movk-maplibre/commit/f19dc6907f78531ce4d9452b3843e4b832fef8e6))
+
 ## [1.3.3](https://github.com/mhaibaraai/movk-maplibre/compare/v1.3.2...v1.3.3) (2026-12-14)
 
 ### 🔧 Chores
