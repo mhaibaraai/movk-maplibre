@@ -1,6 +1,6 @@
 import { readdirSync } from 'node:fs'
-import { join, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { basename, join, normalize } from 'pathe'
 import { createUnplugin } from 'unplugin'
 import type { UnpluginOptions } from 'unplugin'
 import Components from 'unplugin-vue-components'
@@ -19,16 +19,20 @@ export interface MaplibreUnpluginOptions extends MaplibreResolverOptions {
   dts?: boolean
 }
 
-// runtime 目录：dev 经 jiti 解析到 src/runtime，发布时为 dist/runtime
-const runtimeDir = fileURLToPath(new URL('./runtime', import.meta.url))
+const COMPOSABLE_EXT_RE = /\.[cm]?[jt]s$/i
+const DECLARATION_EXT_RE = /\.d\.[cm]?ts$/i
 
-// 递归收集 runtime/components 下 .vue：裸文件名(全局唯一) → 绝对路径
+// runtime 目录：dev 经 jiti 解析到 src/runtime，发布时为 dist/runtime；
+// 经 pathe 归一化为 POSIX 路径，避免 Windows 反斜杠注入 JS import 字符串时触发 \n/\r/\u 等转义破坏路径
+const runtimeDir = normalize(fileURLToPath(new URL('./runtime', import.meta.url)))
+
+// 递归收集 runtime/components 下 .vue：裸文件名(全局唯一) → POSIX 绝对路径
 function componentMap(): Map<string, string> {
   const dir = join(runtimeDir, 'components')
   const map = new Map<string, string>()
   for (const file of readdirSync(dir, { recursive: true }) as string[]) {
     if (!file.endsWith('.vue')) continue
-    map.set(file.slice(file.lastIndexOf(sep) + 1, -'.vue'.length), join(dir, file))
+    map.set(basename(file, '.vue'), join(dir, file))
   }
   return map
 }
@@ -50,9 +54,13 @@ export function maplibreComponentResolver(options: MaplibreResolverOptions = {})
 /** 本库 composables 的自动导入项，注入既有 unplugin-auto-import 实例复用 */
 export function maplibreAutoImports() {
   const cdir = join(runtimeDir, 'composables')
-  return (readdirSync(cdir) as string[])
-    .filter(f => f.endsWith('.ts'))
-    .map(f => f.slice(0, -'.ts'.length))
+  const names = new Set<string>()
+  for (const file of readdirSync(cdir) as string[]) {
+    if (DECLARATION_EXT_RE.test(file) || !COMPOSABLE_EXT_RE.test(file)) continue
+    names.add(file.replace(COMPOSABLE_EXT_RE, ''))
+  }
+  return [...names]
+    .sort()
     .map(name => ({ from: join(cdir, name), imports: [name] }))
 }
 
